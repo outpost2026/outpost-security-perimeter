@@ -158,6 +158,7 @@ Pro případ výpadku WiFi / LTE:
 
 | Senzor | Qty k dispozici | Použito v perimetru |
 |--------|----------------|---------------------|
+| **HC-802A fotopast (SN 6029)** | **1 ks** | ✅ **L-verify (nezávislá důkazní vrstva, instalace 2026-09-27 — docs/hc802a_fotopast.md)** |
 | RCWL-0516 | **2 ks** | ✅ L1 (1 ks) + rezerva (1 ks) |
 | HW-MS03 | **1 ks** | ✅ L2 |
 | HY-SRF05 | **1 ks** | ✅ L3 |

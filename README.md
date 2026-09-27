@@ -48,7 +48,7 @@ Repozitář byl revitalizován z původního "security perimeter" na **Outpost I
 
 | ID | Subsystém | Priorita | Stav |
 | :--- | :--- | :--- | :--- |
-| T01 | Security perimetr (PIR + weight) | HIGH | koncept |
+| T01 | Security perimetr (PIR + weight) | HIGH | koncept — **první HW prvek: fotopast HC-802A SN 6029 instalována 2026-09-27** ([docs/hc802a_fotopast.md](docs/hc802a_fotopast.md)) |
 | T02 | DS18B20 teplota heatsinku | CRITICAL | MVP hotovo |
 | T03 | Modbus telemetrie (POW-HVM3.2H) | HIGH | MVP |
 | T04 | Náhradní NTC termistor | MEDIUM | blocker |
