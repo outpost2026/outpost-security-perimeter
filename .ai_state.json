@@ -6,7 +6,7 @@
   "tasks": {
     "value": {
       "F0": {"name": "Konsolidace struktury", "status": "done", "deadline": "den 1"},
-      "T01": {"name": "Security perimetr (PIR + weight)", "status": "in-progress", "priority": "HIGH", "phase": "F3", "note": "HC-802A SN6029 fotopast registered 2026-09-27, install+test same day; docs/hc802a_fotopast.md"},
+      "T01": {"name": "Security perimetr (PIR + weight)", "status": "in-progress", "priority": "HIGH", "phase": "F3", "note": "HC-802A SN6029 fotopast registered 2026-09-27; docs/hc802a_fotopast.md + Vysio S-R0759/29-23 IP kamera (DIGICAM, app YCC365) manual registered 2026-09-28; docs/vysio_s-r0759_ip_kamera.md"},
       "T02": {"name": "DS18B20 teplota heatsinku", "status": "pending", "priority": "CRITICAL", "phase": "F1"},
       "T03": {"name": "Modbus telemetrie (POW-HVM3.2H)", "status": "pending", "priority": "HIGH", "phase": "F1"},
       "T04": {"name": "Náhradní NTC termistor", "status": "blocker", "priority": "MEDIUM", "phase": "F1"},
